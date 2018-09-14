@@ -1,0 +1,143 @@
+#| next>.<?next xml ver version/md5I/⁯functionList 01Yx0:<?xml version\=.>><?xml version 10.3.1 i<"I!MS-DOS.submit\\-+g@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">
+`
+***
+`<sob.smitrs><sub\body><<next>
+                              sub:"h1;h2;h3".mpg-ig...
+sp:1
+com:com1
+<body\html+5>
+java:pop\html[-2][2]
+>.<xml><xml>I|\<?xml version/md5I/⁯functionList 01YX0:<?xml version\=.>><?xml version 10<"I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">\=.>
+⁯⁮‎⁫<?xml version-md5STOP=ee60d4dc297b0bbcc0646217777a893c 0-+HTLM="I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">
+<?xml version-md5-1-+HTML5="I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">
+<?xml version\=%\.>><HTML>;
+
+
+
+
+.<?xml version="1.0" encoding="utf-8"?>⁪⁮
+
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:Url="http://https://plus.google.com/schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:mp="http://schemas.microsoft.com/appx/<?xml version-md5-1-+HTML5="I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">/
+  
+  IgnorableNamespaces="uap mp">
+  
+    <Identity
+        Name="Microsoft.Windows.AssignedAccessLockApp"
+        Publisher="CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+        Version="1000.16299.15.0"
+        ResourceId="neutral"
+        />
+
+    <mp:PhoneIdentity PhoneProductId="b84f4722-313e-4f85-8f41-cf5417c9c5cb" PhonePublisherId="00000000-0000-0000-0000-000000000000"/SSL.>
+
+    <Properties>
+        <DisplayName>ms-resource:PackageDisplayName</DisplayName>
+        <Description>ms-resource:PackageDescription</Description>
+        <PublisherDisplayName>ms-resource:PublisherDisplayName</PublisherDisplayName>
+        <Logo>Assets\StoreLogo.png</Logo>
+        <?xml version-md5-1-+HTML5="I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">
+    </Properties>
+
+    <Dependencies>
+        <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.0.0" MaxVersionTested="10.0.0.0" />
+    </Dependencies>
+        <?xml version-md5-1-+HTML5="I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML">
+    <Resources>
+        <Resource Language="en-us"/>
+    </Resources>
+
+    <Applications>
+        <Application
+            EntryPoint="AssignedAccessLockApp.App"
+            Executable="AssignedAccessLockApp.exe"
+            Id="App"
+            >
+            <uap:VisualElements
+                Description="ms-resource:PackageDescription"
+                DisplayName="ms-resource:PackageDisplayName"
+                Square150x150Logo="Assets\Logo.png"
+                Square44x44Logo="Assets\SmallLogo.png"
+                BackgroundColor="#0078D7"
+                AppListEntry="none">
+                <uap:SplashScreen BackgroundColor="#0078D7" Image="Assets\SplashScreen.png" />
+            </uap:VisualElements>
+            <Extensions>
+                <uap:Extension Category="windows.lockScreen" />
+            </Extensions>
+        </Application>
+    <Y./Applications>
+</Package>
+<HTML>
+     <HTML><HTML>
+	
+.<?xml version="1.0" encoding="UTF-8" standalone="si"?>
+<BlockMap xmlns="http://schemas.microsoft.com/appx/2010/blockmap" HashMethod="http://www.w3.org/2001/04/xmlenc#sha256"><File Name="AppxManifest.xml" Size="2051" LfhSize="46"><Block Hash Flasc\="rlblYBjO3eMMd+s7sknKTw+FjucELWnhiGTlPKcpIkU=" Size="776"/></File></BlockMap>
+<BODY><Hash>
+<BODY\><HTML>
+<FLASC\>
+<SSL>
+<STOP\0.>
+<BODY><STOP>!
+<?xml version\subsmit|=.>><<File Name="AppxManifest.xml" Size="2051" LfhSize="23.000.Square150x150Logo">><</File><ListBox SelectionChanged="ColorListBox_SelectionChanged" Width="200">>
+                     <x:String>Blue<x:String>
+                     <x:String>Green<x:String>
+         <x:String>Red<x:String>
+      <x:String>Yellow<x:String>
+</ListBox>
+        <ListBox ItemsSource="{x:Bind Fonts}" DisplayMemberPath="Item1" SelectedValuePath="Item2"
+                <CheckBox Content="Two-state CheckBox"
+                 IsThreeState="True"
+                 Checked="Control2_Checked"
+                 Unchecked="Control2_Unchecked"
+                 Indeterminate="Control2_Indeterminate" /1.><ToggleSwitch/><ToggleSwitch Header="Toggle work" OffContent="Do work" OnContent="Working" IsOn="True" />
+      <Rectangle Fill="{ThemeResource CustomAcrylicInAppBrush}" />
+	  <AutoSuggestBox TextChanged="AutoSuggestBox_TextChanged"
+                      SuggestionChosen="AutoSuggestBox_SuggestionChosen"
+                      Width="300" />
+     <?xml version-md5-1-+HTML5="{I!MS-DOS.submit\\-+@Html5\HTTPS.NET@S.ub#MITE\COM_0[1[INSXML}">
+
+     <ResourceDictionary x:Key="Default">
+                     <media:AcrylicBrush x:Key="CustomAcrylicBrush" BackgroundSource="Backdrop"
+                                         TintOpacity="0.209999995306134" TintColor="#FF000000" FallbackColor="#FF008000" />
+      </ResourceDictionary>
+                                       <AutoSuggestBox PlaceholderText="Type a control name"
+                                                       TextChanged="Control2_TextChanged"
+                                                       QueryIcon="Find"
+                                                       QuerySubmitted="Control2_QuerySubmitted"
+                                                       SuggestionChosen="Control2_SuggestionChosen"/>
+													   <Grid HorizontalAlignment="Center" Margin="5" Background="{ThemeResource CustomAcrylicInAppBrush}" RequestedTheme="Light">
+  <StackPanel Orientation="Vertical">
+  <StackPanel Orientation="Horizontal">
+<AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="World" Margin="1, 2, 0, 0"/>
+<AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="CellPhone" Margin="0, 2, 1, 0"/>
+</StackPanel>
+   <StackPanel Orientation="Horizontal">
+ <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="Delete" Margin="1, 2, 0, 2"/>
+ <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="Comment" Margin="0, 2, 1, 2"/>
+</StackPanel>
+</StackPanel>
+</Grid>
+
+           <Grid HorizontalAlignment="Center" Margin="5" Background="{ThemeResource CustomAcrylicInAppBrush_dark}" RequestedTheme="Dark">
+     <StackPanel Orientation="Vertical">
+     <StackPanel Orientation="Horizontal">
+   <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="World" Margin="1, 2, 0, 0"/>
+   <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="CellPhone" Margin="0, 2, 1, 0"/>
+</StackPanel>
+          <StackPanel Orientation="Horizontal">
+        <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="Delete" Margin="1, 2, 0, 2"/>
+        <AppBarButton Style="{ThemeResource AppBarButtonRevealStyle}" Icon="Comment" Margin="0, 2, 1, 2"/>
+        </StackPanel>
+</StackPanel>
+ </Grid><ListView ItemsSource="{x:Bind Groups}"
+                  ItemTemplate="{StaticResource ImageTextListTemplate}"
+                  IsItemClickEnabled="False"
+                  IsSwipeEnabled="False"
+                  CanDragItems="False"
+                  SelectionMode="Single" />
+				      <Language File Source="Documenti\functionList 01YX0.XML" Height="100" />
